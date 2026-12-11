@@ -1,0 +1,21 @@
+name: Arthur proposal visual export
+on:
+  push:
+    branches: [proposal-visual-export]
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: arthur-original-pathway
+          path: |
+            assets/access-0.webp
+            assets/lab-journey.webp
+            assets/connected-1.webp
+            assets/distributed-0.webp
+          if-no-files-found: error
+          retention-days: 7
