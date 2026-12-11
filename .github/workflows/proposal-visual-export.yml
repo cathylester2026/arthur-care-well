@@ -13,6 +13,9 @@ jobs:
         with:
           name: arthur-original-pathway
           path: |
+            asset-bundle.js
+            app.js
+            index.html
             assets/access-0.webp
             assets/lab-journey.webp
             assets/connected-1.webp
